@@ -1,0 +1,8 @@
+# PlatformIO build & library cache
+**/.pio/
+**/.vscode/
+
+# OS & Office temporary files
+~$*.docx
+.DS_Store
+Thumbs.db
