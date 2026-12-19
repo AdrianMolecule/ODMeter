@@ -20,6 +20,8 @@ An open-source, low-cost **Optical Density (OD) Meter** built around an **Arduin
 | **Light Sensor** | GY-302 BH1750FVI Module | 1 | I2C address `0x23`, aligned with cuvette optical window |
 | **Light Source** | 1W High-Power Orange LED | 1 | ~600–610 nm excitation LED |
 | **Current-Limiting Resistors** | `20 Ω`, `0.5W` (wired in parallel) | 2 | Equivalent to `10 Ω, 1W` (~240 mA on the 5V rail) |
+or • 1 × 1N4007 (or 1N4001–1N4007) silicon rectifier diode in series (striped cathode band pointing toward the LED)
+• 2 × 15 Ω (0.5W or 0.25W) resistors wired in parallel = 7.5 Ω equivalent
 | **Cuvette** | Standard `10 mm` path-length cuvette | 1–2 | For blank buffer and test samples |
 | **OLED Display** *(Optional)* | 0.96" I2C OLED (`128x64`, SSD1306) | 1 | Optional standalone readout on the same I2C bus |
 
@@ -37,7 +39,7 @@ An open-source, low-cost **Optical Density (OD) Meter** built around an **Arduin
 | *(Unconnected)* | **`ADDR`** | — | Defaults to I2C address `0x23` |
 
 ### 2. 1W Orange LED Light Source
-* **Nano `5V`** $\rightarrow$ **Two `20 Ω` (`0.5W`) resistors in parallel** $\rightarrow$ **1W Orange LED Anode (`+`)**
+* **Nano `5V`** $\rightarrow$ **Two `20 Ω` (`0.5W`) resistors in parallel** $\rightarrow$ **1W Orange LED Anode (`+`). Option 2 15Ohm paralell resistors and a 1N4007 diode in series so the resistors are cooler**
 * **1W Orange LED Cathode (`-`)** $\rightarrow$ **Nano `GND`**
 
 *(Note: Powering the LED from the regulated/USB-fed `5V` rail rather than `VIN` prevents reverse current draw through the onboard voltage regulator).*
