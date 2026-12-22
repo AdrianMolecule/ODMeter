@@ -43,6 +43,9 @@ or • 1 × 1N4007 (or 1N4001–1N4007) silicon rectifier diode in series (strip
 * **1W Orange LED Cathode (`-`)** $\rightarrow$ **Nano `GND`**
 
 *(Note: Powering the LED from the regulated/USB-fed `5V` rail rather than `VIN` prevents reverse current draw through the onboard voltage regulator).*
+Option3 and better is using DC 3.3/3.7V 5V LED Driver 30-1500MA Constant Current Adjustable Module PWM Control Board instead the resistor
+
+Make sure the wires are soldered to come out of the sensor and the top of the arduino so they fit in the 3D
 
 ---
 
